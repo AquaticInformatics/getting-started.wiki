@@ -30,9 +30,7 @@
 
 The same CSV file format for the `-Task="CREATE TimeSeries CreateTimeSeriess.csv"` task can also be used for the `-Task="UPDATE TimeSeries UpdateTimeSeries.csv"` task. But the CSV shape of an UPDATE task can be much thinner, only needing to supply enough columns to select a series (just the `UniqueId` column or all three `LocationIdentifier`, `ParmeterId`, and `Label` columns), plus one column for each property to update. Any columns not included in the CSV will not be modified.
 
-Notes:
-- You cannot update the `UtcOffset` column of an existing series. When the `-Task='UPDATE TimeSeries pathToCsv'` task is used, the `UtcOffset` column will be ignored if it exists in the CSV file.
-- When all the column values match the current series' property values, no change will be made to the series. A series will only be modified when at least one property value is changed.
+For more detailed information, refer to the comments in `SampleTimeSeries.csv` file included in the tool package.
 
 ## Format of time-series extended attribute columns
 
