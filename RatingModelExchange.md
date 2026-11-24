@@ -1,4 +1,4 @@
-Download the [latest RatingModelEchange.exe here](https://github.com/AquaticInformatics/getting-started/releases/RatingModelExchange)
+Download the [latest RatingModelEchange.exe here](https://aquaticinformatics.deskpro.com/kb/articles/1127-aquarius-time-series-rating-model-exchange-utility)
 
 ## RatingModelExchange
 
