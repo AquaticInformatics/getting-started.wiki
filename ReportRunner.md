@@ -1,4 +1,4 @@
-Download the [latest ReportRunner.exe here](https://github.com/AquaticInformatics/getting-started/releases/ReportRunner)
+Download the [latest ReportRunner.exe here](https://aquaticinformatics.deskpro.com/kb/articles/2414-aquarius-time-series-report-runner-utility)
 
 # ReportRunner
 
