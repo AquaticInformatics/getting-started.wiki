@@ -1,4 +1,4 @@
-Download the [latest ProvisioningTool.zip here](https://github.com/AquaticInformatics/getting-started/releases/ProvisioningTool)
+Download the [latest ProvisioningTool.zip here](https://aquaticinformatics.deskpro.com/kb/articles/2891-aquarius-time-series-provisioning-tool)
 
 # ProvisioningTool.exe
 
