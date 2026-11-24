@@ -1,4 +1,4 @@
-Download the [latest AttachmentUploader.exe here](https://github.com/AquaticInformatics/getting-started/releases/AttachmentUploader)
+Download the [latest AttachmentUploader.exe here](https://aquaticinformatics.deskpro.com/kb/articles/1260-aquarius-time-series-attachment-uploader)
 
 # AttachmentUploader
 
