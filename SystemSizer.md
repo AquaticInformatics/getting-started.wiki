@@ -1,4 +1,4 @@
-Download the [latest SystemSizer.exe here](https://github.com/AquaticInformatics/getting-started/releases/SystemSizer)
+Download the [latest SystemSizer.exe here](https://aquaticinformatics.deskpro.com/kb/articles/586-aquarius-how-to-use-the-systemsizer-program-to-collect-logs)
 
 ### Allow outbound TCP connections on port 22 to `sftp.aquaticinformatics.com` and everything will be automatic.
 
