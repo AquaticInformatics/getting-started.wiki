@@ -1,8 +1,8 @@
 ![](https://github.com/AquaticInformatics/aquarius-sdk-net/raw/develop/images/aquatic-informatics.svg)
 
-Please visit our main [Support portal](https://aquaticinformatics.com/support) if you have AQUARIUS product questions.
+Please visit our main [Support portal](https://aquaticinformatics.deskpro.com/en-US/login) if you have AQUARIUS product questions.
 
-This wiki provides some extra documentation for some freely-downloadable offerings.
+This wiki provides some extra documentation for tools available here or on the support portal.
 
 Check the sidebar for documentation on a specific item.
 
