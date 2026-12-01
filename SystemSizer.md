@@ -25,7 +25,7 @@ A better name might now be "LogZipper.exe", but we are stuck with the original n
 
 ## Usage instructions
 
-**1) Download [SystemSizer.exe](https://github.com/AquaticInformatics/getting-started/releases/download/SystemSizer/SystemSizer.exe) to your app server**
+**1) Download [SystemSizer.exe](https://aquaticinformatics.deskpro.com/kb/articles/586-aquarius-how-to-use-the-systemsizer-program-to-collect-logs) to your app server**
 
 **2) Unblock the downloaded EXE**
 
