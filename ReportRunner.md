@@ -3,7 +3,7 @@ Download the [latest ReportRunner.exe here](https://aquaticinformatics.deskpro.c
 # ReportRunner
 
 - It's a single EXE, no installation or unzip operation of 40+ binaries is required.
-- Works with AQTS 2017.3-onwards.
+- Works with AQTS 2019.1-onwards.
 - Run a report from the command line.
 - Uses standard process exit codes. 0 for success, 1 for errors.
 - Supports the [common command line options syntax](https://github.com/AquaticInformatics/examples/wiki/Common-command-line-options) used by many free Aquatic Informatics tools.
