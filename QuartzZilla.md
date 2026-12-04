@@ -1,6 +1,6 @@
 ## QuartZilla
 
-Download the [latest EXE here](https://github.com/AquaticInformatics/getting-started/releases/tag/QuartzZilla)
+Download the [latest EXE here](https://aquaticinformatics.deskpro.com/kb/articles/3039-aqts-quartzzilla)
 
 This console utility can force a Quartz job (AqAutomationService job) to run immediately.
 
