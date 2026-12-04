@@ -2,7 +2,7 @@ Download the [latest AqsAttachmentUploader.exe here](https://github.com/AquaticI
 
 # AqsAttachmentUploader
 
-This console utility can be used to upload many attachments to an AQUARIUS Samples system.
+This console utility can be used to upload many attachments to an Aquarius Samples system.
 
 - A single EXE .NET console utility for uploading many attachments at once.
 - Files to upload are organized by folders named as location identifiers.
@@ -36,7 +36,7 @@ You can inspect the `AqsAttachmentUploader.log` for `WARN` messages, and resolve
 
 ## Turn off Dry-run mode once you are ready to start uploading files.
 
-Once you are happy with how the tool will categorize your attachments, you can start uploading attachments to AQUARIUS Samples.
+Once you are happy with how the tool will categorize your attachments, you can start uploading attachments to Aquarius Samples.
 
 Use the `/DryRun=false` option (or its `/Y` shortcut) to disable the dry-run and start uploading attachments.
 
@@ -266,7 +266,7 @@ Patterns are matched in the order they are specified. If you are getting mismatc
 The `-AttachmentInfo=csvpath` option can be used to:
 - Provide an explicit mapping of attachments to a target location or target field visit.
 - Provide a comment for the attachment.
-- Override the attachment filename stored in AQUARIUS Samples.
+- Override the attachment filename stored in Aquarius Samples.
 
 This CSV file can be useful to control which attachments get uploaded to which locations and visits, when no implicit mapping can be inferred from the layout of the source folder or ZIP archive.
 
@@ -288,7 +288,7 @@ The CSV has the following shape:
 
 | Column | Required? | Description |
 |---|---|---|
-| **Location** | Y | The AQUARIUS Samples sampling location ID, or [location alias](#location-identifier-aliases). |
+| **Location** | Y | The Aquarius Samples sampling location ID, or [location alias](#location-identifier-aliases). |
 | **Filename** | Y | The source path of the file, relative to the **-Root**=*folder* path. Forward-slashes `/` and backward-slashes `\` within the path are treated identically.<br/><br/>When the source file is within a ZIP archive, the source path is the combination of the relative path to the ZIP plus the path within the ZIP archive.<br/><br/>`somefile.pdf` - Will match root\somefile.pdf<br/>`archive.zip/somefolder/somefile.pdf` - Will match the "somefolder\somefile.pdf within the root\archive.zip|
 | **Comments** | Y | When not empty, the text will be added as a comment to the attached file. |
 | **UploadedFilename** | N | When not empty, the attachment will be uploaded with this filename, instead of the source filename. |
