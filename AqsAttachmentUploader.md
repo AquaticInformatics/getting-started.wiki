@@ -1,4 +1,4 @@
-Download the [latest AqsAttachmentUploader.exe here](https://github.com/AquaticInformatics/getting-started/releases/AqsAttachmentUploader)
+Download the [latest AqsAttachmentUploader.exe here](https://aquaticinformatics.deskpro.com/en-US/kb/articles/aqs-aqsattachmentuploader)
 
 # AqsAttachmentUploader
 
